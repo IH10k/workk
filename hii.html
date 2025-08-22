@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover East Asia</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background: linear-gradient(to bottom, #9DC183, #5C7650);
+    }
+    section {
+      padding: 80px 20px;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(to right, #9DC183, #5C7650);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    h2 {
+      color: #222;
+      margin-bottom: 20px;
+      font-size: 2.2em;
+    }
+    .topic {
+      background: #DCCEAC;
+      margin: 30px auto;
+      max-width: 1000px;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+    .topic:hover {
+      transform: scale(1.02);
+    }
+    .topic img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin: 20px 0;
+    }
+    .review-slider {
+      overflow: hidden;
+      height: 100px;
+      margin-top: 20px;
+    }
+    .reviews {
+      display: flex;
+      animation: slide 20s linear infinite;
+    }
+    .review {
+      min-width: 100%;
+      padding: 20px;
+      background: #DCCEAC;
+      margin-right: 10px;
+      border-radius: 10px;
+      font-style: italic;
+      color: #444;
+    }
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(0); }
+      25% { transform: translateX(-100%); }
+      45% { transform: translateX(-100%); }
+      50% { transform: translateX(-200%); }
+      70% { transform: translateX(-200%); }
+      75% { transform: translateX(-300%); }
+      95% { transform: translateX(-300%); }
+      100% { transform: translateX(-400%); }
+    }
+    form, .quiz {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 600px;
+      margin: 30px auto 0;
+    }
+    input, textarea, button, select {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: linear-gradient(to right, #ff6b6b, #f8e71c);
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      border: none;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    .quiz-result {
+      font-weight: bold;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Discover East Asia</h1>
+    <p>Come explore the amazing beauty of East Asia with us! This vibrant region is full of variety—from the snowy winters in northern China to the warm summers in South Korea and the pleasant climate of Japan. These different weather patterns help create unique homes for animals like Japan’s snow monkeys, China’s giant pandas, and Korea’s Asiatic black bears. East Asia is also known for its breathtaking landmarks, like the Forbidden City, Mount Fuji, and Gyeongbokgung Palace, each telling stories from long ago. And let’s not forget the delicious food! From sushi and dumplings to spicy kimchi and warm bowls of ramen, every dish has something special to offer. Plus, some of the world’s coolest inventions—like paper, gunpowder, and the compass—came from here! This fun and exciting journey through East Asia was put together by Kanishka, Shikha, Mohnish, Ayush, and Sahasra, who each explored a different part—climate, wildlife, monuments, cuisine, and inventions—to show you just how awesome East Asia really is!
+</p>
+  </header>
+
+  <section class="topic">
+    <h2>1. Climate & Ecosystem — Ayush</h2>
+    <p>East Asia experiences a mix of climates: icy Siberian winds in the north, tropical heat in the south, and monsoons across coastal regions. These conditions create lush rainforests in southern China, bamboo groves in Japan, and alpine flora in Korea's mountains.
+
+East Asia’s climate is incredibly diverse, ranging from the freezing winters of northern China and Japan to the hot, humid summers of South Korea and southern parts of the region. This variety in climate creates a wide range of ecosystems—from snowy mountains and thick forests to coastal wetlands and bamboo groves. These ecosystems are home to many unique plants and animals, like cherry blossom trees, red-crowned cranes, giant pandas, and rare marine life. Seasonal changes like monsoons and typhoons also play an important role in shaping the environment, affecting everything from farming to wildlife behavior. Thanks to this rich mix of climates and landscapes, East Asia is one of the most biologically and environmentally diverse areas in the world.
+</p>
+
+    <img src="https://i.pinimg.com/originals/84/46/20/844620df88c3027d102307bb2884ee57.jpg" alt="Japanese hot spring ecosystem">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.FDpFH0v0_0OJdnG1n7rJ2QHaEK?pid=Api&P=0&h=180" alt="Japanese winters">
+    <img src="https://cdn.kimkim.com/files/a/images/2f682c9620c53c376e2a67cd3e5a1bf9d42619bc/original-a2e0aca938efc06a7820b2d30dba9a7e.jpg" alt="South Korean skies">
+    <div class="review-slider">
+      <div class="reviews">
+        <div class="review">"Snow monkeys in hot springs? So cool!"</div>
+        <div class="review">"Okinawa’s climate felt like Hawaii!"</div>
+        <div class="review">"The ecosystems are so diverse there."</div>
+        <div class="review">"Korean mountains in spring are heaven."</div>
+        <div class="review">"Loved the rainforests in southern China!"</div>
+	<div class="review">"I really want to go there now, this presentation is greatly conducted by Ayush."</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic">
+    <h2>2. Wildlife — Shikha</h2>
+    <p>Wildlife in East Asia includes endangered species like the Giant Panda, Amur Leopard, and Japanese Macaque. Many animals are deeply tied to cultural beliefs, like the crane symbolizing longevity in Japan.
+
+East Asia is home to some of the most fascinating wildlife and ecosystems in the world. Its rich landscapes—ranging from snowy mountains and dense forests to coastal wetlands and grasslands—support a wide variety of animal and plant life. Iconic species like China’s giant panda, Japan’s snow monkeys, and Korea’s Asiatic black bear all live in these unique habitats. Wetlands attract rare birds like the red-crowned crane, while forests are filled with deer, foxes, and colorful birds. The region’s ecosystems are closely tied to its changing seasons and climate, which influence animal behavior, migration, and plant growth. Sadly, many species are endangered due to habitat loss and pollution, but efforts like national parks and wildlife protection programs are helping to preserve this amazing natural world. East Asia’s wildlife and ecosystems are a true reflection of the region’s beauty, balance, and biodiversity.
+</p>
+    <img src="https://cdn.mos.cms.futurecdn.net/3n8tRry6fYg7sNyhFDPQwR.jpg" alt="Japanese macaque mother with baby">
+    
+    <div class="review-slider">
+      <div class="reviews">
+        <div class="review">"Saw cranes dancing in Hokkaido?"</div>
+        <div class="review">"Baby panda sightings = cutest day ever!"</div>
+        <div class="review">"Leopards in Korea? Didn’t know that!"</div>
+        <div class="review">"Nature lovers MUST visit East Asia."</div>
+        <div class="review">"Shikhas' presentation is wonderful!"</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic">
+    <h2>3. Monuments — Kanishka</h2>
+    <p>East Asia is home to architectural masterpieces like the Great Wall of China, Seoul's Gyeongbokgung Palace, and Kyoto’s Fushimi Inari Shrine. These monuments reflect ancient dynasties, philosophies, and artistry.
+
+East Asia is full of amazing and beautiful monuments that bring history to life in the most exciting way! In China, the grand Forbidden City wows visitors with its golden rooftops and huge courtyards, once home to powerful emperors. Over in Japan, the stunning Mount Fuji stands tall and proud, a mountain so special that it’s been celebrated in art, stories, and traditions for centuries. South Korea’s Gyeongbokgung Palace feels like stepping into a royal fairytale, with colorful buildings and peaceful gardens that were once part of a king’s home. These incredible places aren’t just old buildings—they’re full of stories, culture, and wonder. Exploring these monuments is like taking a fun trip through time, and each one shows the beauty, creativity, and spirit of East Asia!
+</p>
+    <img src="https://globalcastaway.com/wp-content/uploads/2020/05/thailand-landmarks-white-temple-of-chiang-rai-photo.jpg" alt="Fushimi Inari shrine gates">
+    <div class="review-slider">
+    <img src="https://cdn.contexttravel.com/image/upload/c_fill,q_60,w_2400/rgpnkknotkm6hijxozqo.jpg" alt="Forbidden City"
+
+
+      <div class="reviews">
+        <div class="review">"The red gates in Kyoto were magical!"</div>
+        <div class="review">"You feel the history in every step."</div>
+        <div class="review">"Gyeongbokgung had royal guards. Loved it!"</div>
+        <div class="review">"Climbing the Great Wall seems reallyyy surreal. Kanishka was great at capturing the essence of monuments!"</div>
+        <div class="review">"So many temples with cool stories... I find this very intruiging!"</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic">
+    <h2>4. Cuisine — Mohnish</h2>
+    <p>East Asian food is colorful, balanced, and bold. Japanese sushi, Chinese dim sum, and Korean bibimbap each tell tales of geography and culture through taste.
+
+East Asian cuisine is a delicious adventure full of colors, flavors, and fun! Every country has something special to offer—like China’s tasty dumplings and noodles, Japan’s fresh sushi and warm bowls of ramen, and Korea’s spicy kimchi and crispy bibimbap. Meals here aren’t just about food—they’re about family, tradition, and enjoying every bite together. From street food stalls to fancy feasts, there’s always something exciting to try! You’ll find dishes that are sweet, spicy, salty, and everything in between. Even the way food is prepared and served—like with chopsticks or sizzling hot pots—adds to the fun. East Asian cuisine is a perfect mix of taste, culture, and joy, and every bite tells a story you’ll never forget!
+</p>
+    <img src="https://tse4.mm.bing.net/th/id/OIP.XQIww0eJrl8VSqLyJUCWeAHaE8?pid=Api&P=0&h=180" alt="Colorful Korean Bibimbap">
+    
+    <div class="review-slider">
+      <div class="reviews">
+        <div class="review">"Bibimbap seems like a rainbow on a plate!"</div>
+        <div class="review">"Sushi in Japan ruined sushi for me — it's unbeatable!"</div>
+        <div class="review">"Hotpot in China = best group meal ever."</div>
+        <div class="review">"Kimchi everyday? YES please!"</div>
+        <div class="review">"I want to eat like this forever. The cuisine seems wonderful, the explaination by Mohnish is great."</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic">
+    <h2>5. Inventions — Sahasra</h2>
+    <p>Paper, printing, gunpowder, compass — many of humanity’s game-changing inventions began in East Asia. Today, it’s a global tech hub with high-speed trains, robotics, and smart cities.
+
+East Asia is full of brilliant ideas and inventions that have changed the world in the coolest ways! Long ago, amazing minds from this region gave us incredible things like paper, which helped people share stories and knowledge; the compass, which guided explorers across the seas; gunpowder, which added sparks to celebrations and fireworks; and printing, which brought books to life! These inventions weren’t just smart—they were super creative and made life better for everyone. Even today, East Asia is still a hub of innovation, with awesome new technology, robots, gadgets, and cool apps coming out all the time. From ancient times to the modern world, East Asia’s inventions show how powerful imagination and curiosity can be. It’s a place where big ideas are born—and the future is always being invented!
+</p>
+    <img src="https://c8.alamy.com/comp/R6B1K4/chinese-feng-shui-compass-R6B1K4.jpg" alt="Ancient Chinese compass">
+
+    <div class="review-slider">
+      <div class="reviews">
+        <div class="review">"They made paper?! That’s huge!"</div>
+        <div class="review">"Printing started here — mind blown."</div>
+        <div class="review">"Bullet trains were so fast and smooth!"</div>
+        <div class="review">"Robots in Tokyo = future is now."</div>
+        <div class="review">"From history to high-tech — amazing! Sahasra really made a profound impact of the theme."</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="topic" id="quiz-section">
+    <h2>Test Your Knowledge! General Questions :)</h2>
+    <div class="quiz">
+      <label for="q1">1. Which country is famous for the invention of paper?</label>
+      <select id="q1">
+        <option value="">Choose an answer</option>
+        <option value="japan">Japan</option>
+        <option value="china">China</option>
+        <option value="korea">Korea</option>
+      </select>
+
+      <label for="q2">2. What is the traditional Korean side dish made of fermented vegetables?</label>
+      <select id="q2">
+        <option value="">Choose an answer</option>
+        <option value="sushi">Sushi</option>
+        <option value="kimchi">Kimchi</option>
+        <option value="ramen">Ramen</option>
+      </select>
+
+      <label for="q3">3. Which of these is a famous monument in China?</label>
+      <select id="q3">
+        <option value="">Choose an answer</option>
+        <option value="taj">Taj Mahal</option>
+        <option value="himeji">Himeji Castle</option>
+        <option value="greatwall">Great Wall</option>
+      </select>
+
+      <button onclick="checkQuiz()">Submit Answers</button>
+      <p class="quiz-result" id="quiz-result"></p>
+    </div>
+  </section>
+
+  <section class="topic" id="feedback">
+    <h2>Share Your Thoughts</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Write your feedback here..." required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </section>
+
+  <script>
+    document.querySelectorAll('.topic').forEach((section) => {
+      section.style.opacity = 0;
+      section.style.transition = 'opacity 1s ease-out';
+    });
+    window.addEventListener('scroll', () => {
+      document.querySelectorAll('.topic').forEach((section) => {
+        const rect = section.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          section.style.opacity = 1;
+        }
+      });
+    });
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your feedback!');
+      this.reset();
+    });
+    function checkQuiz() {
+      const q1 = document.getElementById('q1').value;
+      const q2 = document.getElementById('q2').value;
+      const q3 = document.getElementById('q3').value;
+      let score = 0;
+      if (q1 === 'china') score++;
+      if (q2 === 'kimchi') score++;
+      if (q3 === 'greatwall') score++;
+      document.getElementById('quiz-result').textContent = `You scored ${score}/3!`;
+    }
+  </script>
+</body>
+</html>
